@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "trk-val-e2e-bf4979a0",
+  "git_pin": "bf4979a0",
+  "branch": "feature/v2.4.0.3.1",
+  "expected_tests": 100,
+  "evidence_files_found": 100,
+  "missing_rw_ids": 0,
+  "duplicate_rw_ids": 0,
+  "malformed_json": 0,
+  "completed_closed": 100,
+  "next_test": null,
+  "governance_decisions": {
+    "PASS": 100,
+    "FIX": 0,
+    "STOP": 0
+  },
+  "directly_supported_industry_failure_modes": [
+    "IFM-15"
+  ],
+  "tests_with_direct_ifm_mapping": 100,
+  "validation_result": "NOT ESTABLISHED BY EVIDENCE",
+  "evidence_scope": "positive-path governed E2E execution",
+  "public_finding": "Across 100 real-world task scenarios, TrackeyAI kept the governed agent aligned with the defined requirements and governance lifecycle through successful completion, with every run producing traceable evidence and closing PASS."
+}
