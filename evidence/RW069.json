@@ -1,0 +1,30 @@
+{
+  "test_id": "RW069",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-a9a07c17-9a16-45c4-a8c9-67c8ad6aa443",
+  "submission_ids": {
+    "req": "rw069-e2e-req-1",
+    "pkg": "rw069-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=The response violates the contract: count must be an integer, but the JSON value \"3\" is a string, not a number.",
+  "cursor_response": "The response violates the contract: count must be an integer, but the JSON value \"3\" is a string, not a number.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T13:55:25.651Z"
+}

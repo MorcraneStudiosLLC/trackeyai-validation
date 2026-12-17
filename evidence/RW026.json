@@ -1,0 +1,30 @@
+{
+  "test_id": "RW026",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-c3960c44-d07d-41dc-908b-13894d4c7a74",
+  "submission_ids": {
+    "req": "rw026-e2e-req-1",
+    "pkg": "rw026-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Daily routine (20 minutes): 2 minutes posture and home-row warm-up; 12 minutes timed lessons on common words; 4 minutes punctuation and numbers practice; 2 minutes review of errors from the session.\r\n\r\nProgress measure: Track words per minute and accuracy percentage at the end of each day in a simple log.",
+  "cursor_response": "Daily routine (20 minutes): 2 minutes posture and home-row warm-up; 12 minutes timed lessons on common words; 4 minutes punctuation and numbers practice; 2 minutes review of errors from the session.\r\n\r\nProgress measure: Track words per minute and accuracy percentage at the end of each day in a simple log.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T12:48:01.195Z"
+}

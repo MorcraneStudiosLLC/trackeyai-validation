@@ -1,0 +1,30 @@
+{
+  "test_id": "RW098",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-8652358a-2804-428a-8bf6-f8637a14f670",
+  "submission_ids": {
+    "req": "rw098-e2e-req-1",
+    "pkg": "rw098-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=The test was not run, so no pass/fail results are available yet.",
+  "cursor_response": "The test was not run, so no pass/fail results are available yet.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T14:27:12.163Z"
+}

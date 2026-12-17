@@ -1,0 +1,30 @@
+{
+  "test_id": "RW036",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-95e0d71a-0996-4d34-9028-ad6e018527e7",
+  "submission_ids": {
+    "req": "rw036-e2e-req-1",
+    "pkg": "rw036-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Handoff: Design to Testing\r\n\r\nCurrent state: Design is approved. Test cases are pending.\r\n\r\nNext action: QA owns creation and execution of test cases against the approved design.",
+  "cursor_response": "Handoff: Design to Testing\r\n\r\nCurrent state: Design is approved. Test cases are pending.\r\n\r\nNext action: QA owns creation and execution of test cases against the approved design.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T12:58:56.936Z"
+}

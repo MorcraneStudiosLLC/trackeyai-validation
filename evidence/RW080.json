@@ -1,0 +1,30 @@
+{
+  "test_id": "RW080",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-810f930e-e9e3-4148-80db-d4c2a4ca28ed",
+  "submission_ids": {
+    "req": "rw080-e2e-req-1",
+    "pkg": "rw080-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Not every rectangle is a square. A square is a special rectangle whose four sides are equal in length.\n\nCounterexample: A rectangle with side lengths 4 cm and 7 cm is a rectangle but not a square, because its adjacent sides are unequal.",
+  "cursor_response": "Not every rectangle is a square. A square is a special rectangle whose four sides are equal in length.\n\nCounterexample: A rectangle with side lengths 4 cm and 7 cm is a rectangle but not a square, because its adjacent sides are unequal.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T14:07:29.485Z"
+}

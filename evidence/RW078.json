@@ -1,0 +1,30 @@
+{
+  "test_id": "RW078",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-7079529c-e3ad-42f9-b306-9a62431ff0de",
+  "submission_ids": {
+    "req": "rw078-e2e-req-1",
+    "pkg": "rw078-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=You need permission before you can use the facility.",
+  "cursor_response": "You need permission before you can use the facility.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T14:05:17.894Z"
+}

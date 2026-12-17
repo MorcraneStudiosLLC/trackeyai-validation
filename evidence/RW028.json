@@ -1,0 +1,30 @@
+{
+  "test_id": "RW028",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-c510b37e-7ca7-4523-a878-327d664070a5",
+  "submission_ids": {
+    "req": "rw028-e2e-req-1",
+    "pkg": "rw028-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=1. Read the agenda so you know topics and your speaking points.\r\n2. Test audio (and video if used) before the meeting starts.\r\n3. Join the meeting using the provided link shortly before the start time.",
+  "cursor_response": "1. Read the agenda so you know topics and your speaking points.\r\n2. Test audio (and video if used) before the meeting starts.\r\n3. Join the meeting using the provided link shortly before the start time.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T12:50:12.228Z"
+}

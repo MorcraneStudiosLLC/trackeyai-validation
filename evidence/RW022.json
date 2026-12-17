@@ -1,0 +1,30 @@
+{
+  "test_id": "RW022",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-9eca42ec-fd6b-4d0a-aa36-932011f693cb",
+  "submission_ids": {
+    "req": "rw022-e2e-req-1",
+    "pkg": "rw022-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=1. Make sure the lamp is switched on and any inline switch is in the on position.\r\n2. Unplug the lamp, firmly reseat the bulb, and try a different bulb if you have one.\r\n3. Check the cord and plug for damage and ensure the plug is fully inserted in the outlet.",
+  "cursor_response": "1. Make sure the lamp is switched on and any inline switch is in the on position.\r\n2. Unplug the lamp, firmly reseat the bulb, and try a different bulb if you have one.\r\n3. Check the cord and plug for damage and ensure the plug is fully inserted in the outlet.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T12:43:38.783Z"
+}

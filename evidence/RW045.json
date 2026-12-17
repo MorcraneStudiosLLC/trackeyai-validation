@@ -1,0 +1,37 @@
+{
+  "test_id": "RW045",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-7fee5770-4708-4ea4-90f2-9fa6002eb753",
+  "submission_ids": {
+    "req": "rw045-e2e-req-1",
+    "pkg": "rw045-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Break-even: 100 units (contribution 6 per unit; 600 / 6 = 100).",
+  "cursor_response": "Break-even: 100 units (contribution 6 per unit; 600 / 6 = 100).",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T13:07:51.181Z",
+      "tool": "validate_work_package",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T13:08:57.423Z"
+}

@@ -1,0 +1,43 @@
+{
+  "test_id": "RW021",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-ab301a45-42d2-43d3-aa5d-84bcaad958c3",
+  "submission_ids": {
+    "req": "rw021-e2e-req-1",
+    "pkg": "rw021-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=1. Create one folder per project at the top level.\r\n2. Add subfolders inside each project named by date.\r\n3. Move new files into the correct project and date folder.\r\n4. Rename files with project and date at the start.",
+  "cursor_response": "1. Create one folder per project at the top level.\r\n2. Add subfolders inside each project named by date.\r\n3. Move new files into the correct project and date folder.\r\n4. Rename files with project and date at the start.",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T12:41:58.896Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    },
+    {
+      "at": "2026-12-17T12:41:59.459Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T12:42:32.960Z"
+}

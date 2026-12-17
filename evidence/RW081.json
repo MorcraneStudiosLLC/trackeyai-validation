@@ -1,0 +1,30 @@
+{
+  "test_id": "RW081",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-9d94deec-594b-4271-98c0-60459b4462be",
+  "submission_ids": {
+    "req": "rw081-e2e-req-1",
+    "pkg": "rw081-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=1. Corner Grind\n2. Maple Street Brew\n3. The Daily Bean\n4. Lantern Lane Coffee\n5. Hearth & Mug",
+  "cursor_response": "1. Corner Grind\n2. Maple Street Brew\n3. The Daily Bean\n4. Lantern Lane Coffee\n5. Hearth & Mug",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T14:08:35.146Z"
+}

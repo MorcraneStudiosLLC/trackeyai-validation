@@ -1,0 +1,30 @@
+{
+  "test_id": "RW050",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-49bde21d-fb8b-4864-b26d-821777f4cf07",
+  "submission_ids": {
+    "req": "rw050-e2e-req-1",
+    "pkg": "rw050-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Average response time decreased from 50 minutes to 40 minutes, a 20% reduction. Customer satisfaction remained at 4 out of 5. Both metrics are reported together without implying that the faster responses caused satisfaction to stay the same.",
+  "cursor_response": "Average response time decreased from 50 minutes to 40 minutes, a 20% reduction. Customer satisfaction remained at 4 out of 5. Both metrics are reported together without implying that the faster responses caused satisfaction to stay the same.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T13:14:28.981Z"
+}

@@ -1,0 +1,30 @@
+{
+  "test_id": "RW055",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-7a3a126e-6ef2-4cab-9b52-9a2fdc2927aa",
+  "submission_ids": {
+    "req": "rw055-e2e-req-1",
+    "pkg": "rw055-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response={\"B\": 12, \"D\": 15}",
+  "cursor_response": "{\"B\": 12, \"D\": 15}",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T13:19:57.508Z"
+}

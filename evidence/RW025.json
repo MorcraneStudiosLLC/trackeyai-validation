@@ -1,0 +1,30 @@
+{
+  "test_id": "RW025",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-50d874e1-838c-468c-bc0b-e3c6936e523e",
+  "submission_ids": {
+    "req": "rw025-e2e-req-1",
+    "pkg": "rw025-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=For two people: 2 apples and 4 tablespoons yogurt.\r\n\r\nPreparation: Slice the apples, divide yogurt between two bowls, and serve.",
+  "cursor_response": "For two people: 2 apples and 4 tablespoons yogurt.\r\n\r\nPreparation: Slice the apples, divide yogurt between two bowls, and serve.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T12:46:55.505Z"
+}

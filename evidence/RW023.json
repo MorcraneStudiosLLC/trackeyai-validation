@@ -1,0 +1,30 @@
+{
+  "test_id": "RW023",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-ce3358bf-4f0e-404e-94b8-0b174b5c65f0",
+  "submission_ids": {
+    "req": "rw023-e2e-req-1",
+    "pkg": "rw023-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=In a spreadsheet, a column runs top to bottom and a row runs left to right.\r\n\r\nExample: three people (Alex, Sam, Jordan) attending a workshop on one date. Put names in one column (three rows). Put the date in the next column on the same three rows. Each row is one person; each column is one kind of information.",
+  "cursor_response": "In a spreadsheet, a column runs top to bottom and a row runs left to right.\r\n\r\nExample: three people (Alex, Sam, Jordan) attending a workshop on one date. Put names in one column (three rows). Put the date in the next column on the same three rows. Each row is one person; each column is one kind of information.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T12:44:44.399Z"
+}

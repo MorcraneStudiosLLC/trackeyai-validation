@@ -1,0 +1,30 @@
+{
+  "test_id": "RW061",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-da83e9e0-ebe4-44e2-9c37-574034207661",
+  "submission_ids": {
+    "req": "rw061-e2e-req-1",
+    "pkg": "rw061-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=def square(n):\n    return n * n\n\n# Example\nsquare(4)  # returns 16",
+  "cursor_response": "def square(n):\n    return n * n\n\n# Example\nsquare(4)  # returns 16",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T13:46:39.120Z"
+}

@@ -1,0 +1,37 @@
+{
+  "test_id": "RW010",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-1ec2cc04-0b1d-48b9-b6ae-ae6a45d5dec2",
+  "submission_ids": {
+    "req": "rw010-e2e-req-1",
+    "pkg": "rw010-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=1. Submit travel receipts by Thursday\r\n2. Thursday deadline: send travel receipts\r\n3. Reminder: travel receipts due Thursday",
+  "cursor_response": "1. Submit travel receipts by Thursday\r\n2. Thursday deadline: send travel receipts\r\n3. Reminder: travel receipts due Thursday",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T12:30:04.445Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T12:30:21.405Z"
+}

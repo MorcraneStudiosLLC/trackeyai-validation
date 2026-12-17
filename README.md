@@ -98,7 +98,7 @@ Not the reverse.
 
 ## Status
 
-The initial public evidence framework is being populated from the completed `trk-val-e2e-bf4979a0` campaign. Raw/derived artifacts are being added only when their provenance and public-release suitability have been checked. RW001 is published as raw source evidence; RW002–RW100 remain pending transfer of the original raw files and will not be reconstructed from derived data.
+The public evidence corpus for the completed `trk-val-e2e-bf4979a0` campaign (`git_pin` `bf4979a0`) includes **all 100 raw per-scenario JSON artifacts** under [`evidence/`](evidence/) (**RW001–RW100**). **RW002–RW100** were published from an integrity-verified export with SHA-256 checks recorded in [`evidence/raw-evidence-manifest.json`](evidence/raw-evidence-manifest.json). Derived metrics and classifications under `results/` remain non-authoritative relative to raw evidence.
 
 ---
 

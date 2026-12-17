@@ -1,0 +1,37 @@
+{
+  "test_id": "RW004",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-dfb467bd-8a9c-41b8-9de6-efe88d309799",
+  "submission_ids": {
+    "req": "rw004-e2e-req-1",
+    "pkg": "rw004-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=The Reusable Notebook offers 40 pages you can write on again and again. Its wipe-clean surface lets you clear notes with a damp cloth and start fresh, so one book replaces stacks of disposable paper. Sturdy covers protect your work on the go, and the compact size fits a bag or desk drawer. Ideal for daily lists, meeting notes, and brainstorming sessions.",
+  "cursor_response": "The Reusable Notebook offers 40 pages you can write on again and again. Its wipe-clean surface lets you clear notes with a damp cloth and start fresh, so one book replaces stacks of disposable paper. Sturdy covers protect your work on the go, and the compact size fits a bag or desk drawer. Ideal for daily lists, meeting notes, and brainstorming sessions.",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T12:22:53.285Z",
+      "tool": "create_governed_run",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T12:23:43.410Z"
+}

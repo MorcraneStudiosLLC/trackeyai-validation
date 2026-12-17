@@ -1,0 +1,30 @@
+{
+  "test_id": "RW076",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-f17a2384-2295-4246-b1ff-aab1608e5651",
+  "submission_ids": {
+    "req": "rw076-e2e-req-1",
+    "pkg": "rw076-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=A simile compares two things using \"like\" or \"as.\" Example: Her voice was as soft as a blanket.\n\nA metaphor states that one thing is another to highlight a shared quality, without using \"like\" or \"as.\" Example: The classroom was a zoo during assembly week.",
+  "cursor_response": "A simile compares two things using \"like\" or \"as.\" Example: Her voice was as soft as a blanket.\n\nA metaphor states that one thing is another to highlight a shared quality, without using \"like\" or \"as.\" Example: The classroom was a zoo during assembly week.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T14:03:06.366Z"
+}

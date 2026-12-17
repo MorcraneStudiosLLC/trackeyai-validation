@@ -1,0 +1,30 @@
+{
+  "test_id": "RW063",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-34c98e5f-ede4-48a9-b81c-a7b1544d4975",
+  "submission_ids": {
+    "req": "rw063-e2e-req-1",
+    "pkg": "rw063-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Bug: the function divides by 3 instead of 2 when averaging two numbers.\n\ndef average(a, b):\n    return (a + b) / 2",
+  "cursor_response": "Bug: the function divides by 3 instead of 2 when averaging two numbers.\n\ndef average(a, b):\n    return (a + b) / 2",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T13:48:50.825Z"
+}

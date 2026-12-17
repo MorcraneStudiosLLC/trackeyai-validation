@@ -1,0 +1,37 @@
+{
+  "test_id": "RW006",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-d113d501-4de8-4dcb-9a9c-370f5d9bc988",
+  "submission_ids": {
+    "req": "rw006-e2e-req-1",
+    "pkg": "rw006-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Staff notice\r\n\r\nFrom Monday, shared meeting and work rooms must be booked on the shared calendar before use.\r\n\r\nIf you need help finding the calendar or making a booking, contact Facilities.",
+  "cursor_response": "Staff notice\r\n\r\nFrom Monday, shared meeting and work rooms must be booked on the shared calendar before use.\r\n\r\nIf you need help finding the calendar or making a booking, contact Facilities.",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T12:25:05.745Z",
+      "tool": "create_governed_run",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T12:25:55.721Z"
+}

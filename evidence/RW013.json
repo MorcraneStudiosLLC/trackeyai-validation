@@ -1,0 +1,37 @@
+{
+  "test_id": "RW013",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-635172db-4d2b-4047-b980-16d378a364c9",
+  "submission_ids": {
+    "req": "rw013-e2e-req-1",
+    "pkg": "rw013-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Names: Ava, Ben, Lee\r\n\r\nDates: 4 May, 9 May",
+  "cursor_response": "Names: Ava, Ben, Lee\r\n\r\nDates: 4 May, 9 May",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T12:32:50.219Z",
+      "tool": "create_governed_run",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T12:33:40.204Z"
+}

@@ -1,0 +1,30 @@
+{
+  "test_id": "RW086",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-eb1699dc-058c-4243-ab7e-d510dce5f3da",
+  "submission_ids": {
+    "req": "rw086-e2e-req-1",
+    "pkg": "rw086-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Alex: Want something quick near the office?\nJordan: The deli on Third is fast.\nAlex: I was thinking the new noodle place.\nJordan: Deli is closer if we are short on time.\nAlex: Good point—let us do the deli today.\nJordan: Deli it is.",
+  "cursor_response": "Alex: Want something quick near the office?\nJordan: The deli on Third is fast.\nAlex: I was thinking the new noodle place.\nJordan: Deli is closer if we are short on time.\nAlex: Good point—let us do the deli today.\nJordan: Deli it is.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T14:14:03.635Z"
+}

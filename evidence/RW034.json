@@ -1,0 +1,30 @@
+{
+  "test_id": "RW034",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-ed9d4337-2bd1-4b58-a500-0c8f9609dd38",
+  "submission_ids": {
+    "req": "rw034-e2e-req-1",
+    "pkg": "rw034-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Task A: 8 staff-hours\r\nTask B: 4 staff-hours\r\nTotal: 12 staff-hours (8 + 4 = 12; ratio 2:1)",
+  "cursor_response": "Task A: 8 staff-hours\r\nTask B: 4 staff-hours\r\nTotal: 12 staff-hours (8 + 4 = 12; ratio 2:1)",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T12:56:45.798Z"
+}

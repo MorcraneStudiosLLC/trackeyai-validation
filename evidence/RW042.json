@@ -1,0 +1,55 @@
+{
+  "test_id": "RW042",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-088b5eef-7c77-4913-9b80-6eb8f7fc1c09",
+  "submission_ids": {
+    "req": "rw042-e2e-req-1",
+    "pkg": "rw042-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Gross profit: 300. Gross margin: 37.5%.",
+  "cursor_response": "Gross profit: 300. Gross margin: 37.5%.",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T13:04:30.667Z",
+      "tool": "validate_work_package",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    },
+    {
+      "at": "2026-12-17T13:04:47.262Z",
+      "tool": "create_governed_run",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    },
+    {
+      "at": "2026-12-17T13:05:04.410Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    },
+    {
+      "at": "2026-12-17T13:05:21.564Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T13:05:38.681Z"
+}

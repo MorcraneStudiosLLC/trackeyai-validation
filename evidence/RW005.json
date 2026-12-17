@@ -1,0 +1,37 @@
+{
+  "test_id": "RW005",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-6cbc6563-171f-479f-afae-b446c1ec0c0b",
+  "submission_ids": {
+    "req": "rw005-e2e-req-1",
+    "pkg": "rw005-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Thank you for getting in touch, and I'm sorry your parcel arrived two days late.\r\n\r\nI understand how frustrating that delay can be. If you send me your order number, I will check the tracking details on our side and share what they show.\r\n\r\nPlease let me know if anything else about the delivery looked damaged or incomplete.",
+  "cursor_response": "Thank you for getting in touch, and I'm sorry your parcel arrived two days late.\r\n\r\nI understand how frustrating that delay can be. If you send me your order number, I will check the tracking details on our side and share what they show.\r\n\r\nPlease let me know if anything else about the delivery looked damaged or incomplete.",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T12:23:59.501Z",
+      "tool": "create_governed_run",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T12:24:49.561Z"
+}

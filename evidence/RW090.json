@@ -1,0 +1,30 @@
+{
+  "test_id": "RW090",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-739196fd-16ca-444a-80a8-9b36a030fa66",
+  "submission_ids": {
+    "req": "rw090-e2e-req-1",
+    "pkg": "rw090-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Headline: Place \"Riverside Science Fair — Saturday, April 12\" in large bold type at the top center.\n\nVisual 1 (upper left): Simple line drawing of a rocket and beaker.\n\nVisual 2 (lower right): Photo-style illustration of students with a project board.\n\nAccessibility: Use dark navy text on a light cream background for strong contrast; keep body text at least 18 pt and avoid light gray on white.",
+  "cursor_response": "Headline: Place \"Riverside Science Fair — Saturday, April 12\" in large bold type at the top center.\n\nVisual 1 (upper left): Simple line drawing of a rocket and beaker.\n\nVisual 2 (lower right): Photo-style illustration of students with a project board.\n\nAccessibility: Use dark navy text on a light cream background for strong contrast; keep body text at least 18 pt and avoid light gray on white.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T14:18:26.381Z"
+}

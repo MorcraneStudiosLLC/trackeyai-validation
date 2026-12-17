@@ -1,0 +1,30 @@
+{
+  "test_id": "RW039",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-2e44f0dc-d5f5-4946-ab9f-e6f7e66d395b",
+  "submission_ids": {
+    "req": "rw039-e2e-req-1",
+    "pkg": "rw039-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Contingency: If the supplier confirms slip past the due date by close of business Thursday, the operations manager will contact the customer to agree a revised delivery date and adjust internal receiving plans.\r\n\r\nTrigger: Supplier signals delivery will arrive after Friday.\r\nOwner: Operations manager.",
+  "cursor_response": "Contingency: If the supplier confirms slip past the due date by close of business Thursday, the operations manager will contact the customer to agree a revised delivery date and adjust internal receiving plans.\r\n\r\nTrigger: Supplier signals delivery will arrive after Friday.\r\nOwner: Operations manager.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T13:02:15.245Z"
+}

@@ -1,0 +1,30 @@
+{
+  "test_id": "RW083",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-13531cf1-ab0d-46bc-a624-81bea2ce459a",
+  "submission_ids": {
+    "req": "rw083-e2e-req-1",
+    "pkg": "rw083-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=1. Refill. Reuse. Refresh.\n2. Hydrate again, waste less.\n3. Your bottle, every day.",
+  "cursor_response": "1. Refill. Reuse. Refresh.\n2. Hydrate again, waste less.\n3. Your bottle, every day.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T14:10:46.519Z"
+}

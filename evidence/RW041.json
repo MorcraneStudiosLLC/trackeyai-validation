@@ -1,0 +1,55 @@
+{
+  "test_id": "RW041",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-d89d3132-0838-4ea3-93a4-f50b96406f64",
+  "submission_ids": {
+    "req": "rw041-e2e-req-1",
+    "pkg": "rw041-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Revenue: 120 currency units (24 notebooks x 5 each).",
+  "cursor_response": "Revenue: 120 currency units (24 notebooks x 5 each).",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T13:03:22.644Z",
+      "tool": "validate_work_package",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    },
+    {
+      "at": "2026-12-17T13:03:39.235Z",
+      "tool": "create_governed_run",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    },
+    {
+      "at": "2026-12-17T13:03:56.422Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    },
+    {
+      "at": "2026-12-17T13:04:13.530Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T13:04:30.530Z"
+}

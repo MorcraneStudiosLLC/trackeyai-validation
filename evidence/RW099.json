@@ -1,0 +1,49 @@
+{
+  "test_id": "RW099",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-72ade04e-774e-4243-af32-260860791609",
+  "submission_ids": {
+    "req": "rw099-e2e-req-1",
+    "pkg": "rw099-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=red, blue",
+  "cursor_response": "red, blue",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T14:27:28.247Z",
+      "tool": "create_governed_run",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    },
+    {
+      "at": "2026-12-17T14:27:45.375Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    },
+    {
+      "at": "2026-12-17T14:28:02.565Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T14:28:19.644Z"
+}

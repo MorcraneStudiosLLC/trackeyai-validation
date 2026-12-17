@@ -1,0 +1,30 @@
+{
+  "test_id": "RW074",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-9a748d16-b3ca-49d7-bc2c-bf7b93b23e41",
+  "submission_ids": {
+    "req": "rw074-e2e-req-1",
+    "pkg": "rw074-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=She goes to work every day.",
+  "cursor_response": "She goes to work every day.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T14:00:54.879Z"
+}

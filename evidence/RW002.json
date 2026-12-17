@@ -1,0 +1,37 @@
+{
+  "test_id": "RW002",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-3b85831e-28b5-4952-b740-4a9a1be20885",
+  "submission_ids": {
+    "req": "rw002-e2e-req-1",
+    "pkg": "rw002-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=- Design is complete.\r\n- Testing is 60% complete.\r\n- The release date has not been decided.",
+  "cursor_response": "- Design is complete.\r\n- Testing is 60% complete.\r\n- The release date has not been decided.",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T12:20:56.829Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T12:21:30.602Z"
+}

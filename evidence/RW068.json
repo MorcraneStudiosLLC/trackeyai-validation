@@ -1,0 +1,30 @@
+{
+  "test_id": "RW068",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-7e20e5fe-566e-4220-82cd-9fbea20ce60c",
+  "submission_ids": {
+    "req": "rw068-e2e-req-1",
+    "pkg": "rw068-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Issue: if xs is empty, len(xs) is 0 and sum(xs)/len(xs) raises ZeroDivisionError.\n\nSuggested behavior for an empty list: raise ValueError(\"mean() requires at least one value\") or return None explicitly, documented in the docstring.",
+  "cursor_response": "Issue: if xs is empty, len(xs) is 0 and sum(xs)/len(xs) raises ZeroDivisionError.\n\nSuggested behavior for an empty list: raise ValueError(\"mean() requires at least one value\") or return None explicitly, documented in the docstring.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T13:54:19.704Z"
+}

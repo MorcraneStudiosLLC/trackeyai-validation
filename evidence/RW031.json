@@ -1,0 +1,30 @@
+{
+  "test_id": "RW031",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-42f5cd0d-ccf3-4f95-a536-13a940becf59",
+  "submission_ids": {
+    "req": "rw031-e2e-req-1",
+    "pkg": "rw031-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Week 1: Draft newsletter content and gather assets.\r\nWeek 2: Review drafts and incorporate feedback.\r\nWeek 3: Prepare distribution (recipient list, scheduling, final formatting checks).\r\n\r\nNo publication in this plan—distribution preparation only.",
+  "cursor_response": "Week 1: Draft newsletter content and gather assets.\r\nWeek 2: Review drafts and incorporate feedback.\r\nWeek 3: Prepare distribution (recipient list, scheduling, final formatting checks).\r\n\r\nNo publication in this plan—distribution preparation only.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T12:53:28.948Z"
+}

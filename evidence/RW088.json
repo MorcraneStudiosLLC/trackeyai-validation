@@ -1,0 +1,30 @@
+{
+  "test_id": "RW088",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-7489a8b3-8269-4403-967d-5cc4b3ef9aa1",
+  "submission_ids": {
+    "req": "rw088-e2e-req-1",
+    "pkg": "rw088-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Part 1 — Activity: Host a \"One Book, One Neighborhood\" read-aloud and discussion in the library each evening during reading week.\n\nPart 2 — Message: \"Twenty minutes a day opens every door—read together this week.\"\n\nPart 3 — Measure of success: Track daily attendance and count completed reader pledge cards turned in by Friday.",
+  "cursor_response": "Part 1 — Activity: Host a \"One Book, One Neighborhood\" read-aloud and discussion in the library each evening during reading week.\n\nPart 2 — Message: \"Twenty minutes a day opens every door—read together this week.\"\n\nPart 3 — Measure of success: Track daily attendance and count completed reader pledge cards turned in by Friday.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T14:16:14.997Z"
+}

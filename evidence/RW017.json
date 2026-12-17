@@ -1,0 +1,37 @@
+{
+  "test_id": "RW017",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-6b05469c-4d37-45c0-afc1-6c26bad87ca9",
+  "submission_ids": {
+    "req": "rw017-e2e-req-1",
+    "pkg": "rw017-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=| Risk | Mitigation |\r\n|------|------------|\r\n| Rain may delay filming | Reserve an indoor room |\r\n| A missing lens could halt work | Arrange a spare lens |",
+  "cursor_response": "| Risk | Mitigation |\r\n|------|------------|\r\n| Rain may delay filming | Reserve an indoor room |\r\n| A missing lens could halt work | Arrange a spare lens |",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T12:37:00.206Z",
+      "tool": "validate_work_package",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T12:38:06.366Z"
+}

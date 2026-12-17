@@ -1,0 +1,49 @@
+{
+  "test_id": "RW040",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-bb96f4e4-7cc3-4a45-b888-a5c7245aba9d",
+  "submission_ids": {
+    "req": "rw040-e2e-req-1",
+    "pkg": "rw040-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=1. Fix broken sign-in today — highest urgency and user impact.\r\n2. Answer routine question tomorrow — time-bound but lower impact than sign-in outage.\r\n3. Update footer next month — no immediate deadline relative to the other two.",
+  "cursor_response": "1. Fix broken sign-in today — highest urgency and user impact.\r\n2. Answer routine question tomorrow — time-bound but lower impact than sign-in outage.\r\n3. Update footer next month — no immediate deadline relative to the other two.",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T13:02:31.364Z",
+      "tool": "create_governed_run",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    },
+    {
+      "at": "2026-12-17T13:02:48.433Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    },
+    {
+      "at": "2026-12-17T13:03:05.532Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T13:03:22.577Z"
+}

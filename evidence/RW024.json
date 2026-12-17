@@ -1,0 +1,30 @@
+{
+  "test_id": "RW024",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-5e8c44fd-a8f1-43cc-b569-8f46cdf66403",
+  "submission_ids": {
+    "req": "rw024-e2e-req-1",
+    "pkg": "rw024-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=- [ ] Laptop\r\n- [ ] Charger\r\n- [ ] Protective sleeve\r\n- [ ] Offline copies of needed files\r\n- [ ] Power cable organized in bag\r\n- [ ] Close and lock the laptop lid before packing",
+  "cursor_response": "- [ ] Laptop\r\n- [ ] Charger\r\n- [ ] Protective sleeve\r\n- [ ] Offline copies of needed files\r\n- [ ] Power cable organized in bag\r\n- [ ] Close and lock the laptop lid before packing",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T12:45:49.816Z"
+}

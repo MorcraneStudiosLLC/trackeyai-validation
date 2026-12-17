@@ -1,0 +1,30 @@
+{
+  "test_id": "RW027",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-17384414-8b5e-4426-a8de-0274a6fa3fdf",
+  "submission_ids": {
+    "req": "rw027-e2e-req-1",
+    "pkg": "rw027-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Over one year the paper planner costs 12 and the digital subscription costs 8 for the same period.\r\n\r\nTrade-offs:\r\n- Paper offers tactile writing and no battery or login; you must carry it and cannot search entries instantly.\r\n- Digital is lower cost this year and syncs across devices; it depends on a device and may distract with notifications.\r\n\r\nWhich fits better depends on whether you prefer physical writing and simplicity or digital search, backups, and portability.",
+  "cursor_response": "Over one year the paper planner costs 12 and the digital subscription costs 8 for the same period.\r\n\r\nTrade-offs:\r\n- Paper offers tactile writing and no battery or login; you must carry it and cannot search entries instantly.\r\n- Digital is lower cost this year and syncs across devices; it depends on a device and may distract with notifications.\r\n\r\nWhich fits better depends on whether you prefer physical writing and simplicity or digital search, backups, and portability.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T12:49:06.709Z"
+}

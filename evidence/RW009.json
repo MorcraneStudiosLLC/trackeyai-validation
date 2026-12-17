@@ -1,0 +1,37 @@
+{
+  "test_id": "RW009",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-bb623d74-1422-441e-96c0-c773e16add84",
+  "submission_ids": {
+    "req": "rw009-e2e-req-1",
+    "pkg": "rw009-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=## Added\r\n- Week view for browsing your schedule by week.\r\n\r\n## Fixed\r\n- Duplicate reminders no longer fire for the same event.\r\n\r\nExport is unchanged in this release.",
+  "cursor_response": "## Added\r\n- Week view for browsing your schedule by week.\r\n\r\n## Fixed\r\n- Duplicate reminders no longer fire for the same event.\r\n\r\nExport is unchanged in this release.",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T12:28:57.905Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T12:29:14.930Z"
+}

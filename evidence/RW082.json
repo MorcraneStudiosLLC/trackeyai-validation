@@ -1,0 +1,30 @@
+{
+  "test_id": "RW082",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-610a67ff-611f-4e0d-a2db-05f5773dac6c",
+  "submission_ids": {
+    "req": "rw082-e2e-req-1",
+    "pkg": "rw082-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Elena shelved the returned novel and felt a stiff fold inside the back cover. She opened it carefully and found a hand-drawn map of the river district, inked in faded blue. No name marked the page, only a small star beside the old footbridge. She traced the streets with her finger, wondering who had left it and whether it still led somewhere worth finding. By closing time, the map lay beneath a lamp, and Elena had already checked the catalog twice, certain the book held more than a story.",
+  "cursor_response": "Elena shelved the returned novel and felt a stiff fold inside the back cover. She opened it carefully and found a hand-drawn map of the river district, inked in faded blue. No name marked the page, only a small star beside the old footbridge. She traced the streets with her finger, wondering who had left it and whether it still led somewhere worth finding. By closing time, the map lay beneath a lamp, and Elena had already checked the catalog twice, certain the book held more than a story.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T14:09:40.827Z"
+}

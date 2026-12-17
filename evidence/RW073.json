@@ -1,0 +1,30 @@
+{
+  "test_id": "RW073",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-aa40dd98-ec2e-491b-b421-14deb1f416a4",
+  "submission_ids": {
+    "req": "rw073-e2e-req-1",
+    "pkg": "rw073-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=\"Reliable\" means you can depend on someone or something to behave consistently and do what is expected. Example: My bus is reliable—it almost always arrives on time.",
+  "cursor_response": "\"Reliable\" means you can depend on someone or something to behave consistently and do what is expected. Example: My bus is reliable—it almost always arrives on time.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T13:59:49.270Z"
+}

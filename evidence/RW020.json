@@ -1,0 +1,37 @@
+{
+  "test_id": "RW020",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-cc3f5252-657e-49a0-9e78-f4863d48781f",
+  "submission_ids": {
+    "req": "rw020-e2e-req-1",
+    "pkg": "rw020-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Summary: The sender asks to book a room for a workshop next week. No date, time, location, capacity, attendee count, equipment needs, or contact details were provided.\r\n\r\nMissing information:\r\n- Exact date and time for the workshop\r\n- Room location or building\r\n- Expected headcount or room capacity\r\n- Any setup or AV requirements",
+  "cursor_response": "Summary: The sender asks to book a room for a workshop next week. No date, time, location, capacity, attendee count, equipment needs, or contact details were provided.\r\n\r\nMissing information:\r\n- Exact date and time for the workshop\r\n- Room location or building\r\n- Expected headcount or room capacity\r\n- Any setup or AV requirements",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T12:40:52.460Z",
+      "tool": "submit_checkin",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T12:41:25.997Z"
+}

@@ -1,0 +1,30 @@
+{
+  "test_id": "RW084",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-0c166c32-1ada-425d-8ec1-86588c6230cc",
+  "submission_ids": {
+    "req": "rw084-e2e-req-1",
+    "pkg": "rw084-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Panel 1: A small potted succulent sits on a tidy desk beside a laptop; only a few leaves are visible.\nPanel 2: A week later, a new pale green shoot appears above the soil; a calendar page shows seven days passed.\nPanel 3: The plant is taller with fuller leaves; someone rotates the pot toward the window light.\nPanel 4: The desk plant has grown several inches with healthy foliage; the worker smiles while watering it.",
+  "cursor_response": "Panel 1: A small potted succulent sits on a tidy desk beside a laptop; only a few leaves are visible.\nPanel 2: A week later, a new pale green shoot appears above the soil; a calendar page shows seven days passed.\nPanel 3: The plant is taller with fuller leaves; someone rotates the pot toward the window light.\nPanel 4: The desk plant has grown several inches with healthy foliage; the worker smiles while watering it.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T14:11:52.248Z"
+}

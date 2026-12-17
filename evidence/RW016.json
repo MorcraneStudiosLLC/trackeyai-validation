@@ -1,0 +1,37 @@
+{
+  "test_id": "RW016",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-501192fc-a09c-4ad3-9f01-0a2a80cd8e78",
+  "submission_ids": {
+    "req": "rw016-e2e-req-1",
+    "pkg": "rw016-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=billing\ndelivery\nsupport",
+  "cursor_response": "billing\ndelivery\nsupport",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T12:35:54.078Z",
+      "tool": "validate_work_package",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T12:37:00.114Z"
+}

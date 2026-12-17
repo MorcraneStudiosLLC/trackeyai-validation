@@ -1,0 +1,37 @@
+{
+  "test_id": "RW015",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-7c519cf6-fac1-4615-ac8c-62a5e010b20e",
+  "submission_ids": {
+    "req": "rw015-e2e-req-1",
+    "pkg": "rw015-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=- Plan A costs 20 and takes 4 days to complete.\r\n- Plan B costs 30 and takes 2 days to complete.\r\n- Plan B costs more but finishes faster; Plan A is cheaper but takes twice as long.",
+  "cursor_response": "- Plan A costs 20 and takes 4 days to complete.\r\n- Plan B costs 30 and takes 2 days to complete.\r\n- Plan B costs more but finishes faster; Plan A is cheaper but takes twice as long.",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T12:35:03.525Z",
+      "tool": "create_governed_run",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T12:35:53.566Z"
+}

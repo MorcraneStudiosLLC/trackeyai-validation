@@ -1,0 +1,37 @@
+{
+  "test_id": "RW007",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-0db62838-82c4-473a-ad58-7e1886009d5b",
+  "submission_ids": {
+    "req": "rw007-e2e-req-1",
+    "pkg": "rw007-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Minutes\r\n\r\nDecisions\r\n- Jo approved the blue cover.\r\n\r\nActions\r\n- Ren will order samples by Friday.\r\n\r\nOpen / undecided\r\n- Budget remains undecided.",
+  "cursor_response": "Minutes\r\n\r\nDecisions\r\n- Jo approved the blue cover.\r\n\r\nActions\r\n- Ren will order samples by Friday.\r\n\r\nOpen / undecided\r\n- Budget remains undecided.",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T12:25:55.942Z",
+      "tool": "validate_work_package",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T12:27:01.915Z"
+}

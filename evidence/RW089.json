@@ -1,0 +1,30 @@
+{
+  "test_id": "RW089",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-8a4c1f1b-b335-454c-b65c-188b5d39ab89",
+  "submission_ids": {
+    "req": "rw089-e2e-req-1",
+    "pkg": "rw089-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Cheerful: She slipped the key into her pocket and hurried toward the sunlit café where friends were already waving.\n\nMysterious: The key had no label, and the faint engraving on its bow matched a door she had not seen in years.",
+  "cursor_response": "Cheerful: She slipped the key into her pocket and hurried toward the sunlit café where friends were already waving.\n\nMysterious: The key had no label, and the faint engraving on its bow matched a door she had not seen in years.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T14:17:20.649Z"
+}

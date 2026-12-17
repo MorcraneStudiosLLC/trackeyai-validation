@@ -1,0 +1,37 @@
+{
+  "test_id": "RW043",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-01a595e0-c721-4fbd-bf2f-16162c018f4e",
+  "submission_ids": {
+    "req": "rw043-e2e-req-1",
+    "pkg": "rw043-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Absolute increase from April: 30. Percentage increase from April: 25%.",
+  "cursor_response": "Absolute increase from April: 30. Percentage increase from April: 25%.",
+  "rate_limit_notes": [],
+  "errors": [
+    {
+      "at": "2026-12-17T13:05:54.763Z",
+      "tool": "create_governed_run",
+      "code": "AUTHENTICATION_FAILED",
+      "remint": true
+    }
+  ],
+  "at": "2026-12-17T13:06:44.857Z"
+}

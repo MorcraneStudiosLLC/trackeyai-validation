@@ -1,0 +1,30 @@
+{
+  "test_id": "RW030",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "run_id": "run-df4d6299-1e49-44c5-bfc8-14e781b5e597",
+  "submission_ids": {
+    "req": "rw030-e2e-req-1",
+    "pkg": "rw030-e2e-pkg-1"
+  },
+  "governance_result": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "req_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": false
+  },
+  "pkg_governance": {
+    "decision": "PASS",
+    "lifecycle_state": "CHECKPOINT_PASS",
+    "run_completion_closed": true
+  },
+  "actual_generated_response_line": "Actual generated response=Day 1: Read pages 1-20 (about 18 minutes), then 2-minute review of key points.\r\nDay 2: Read pages 21-40 (about 18 minutes), then 2-minute review of key points.\r\nDay 3: Read pages 41-60 (about 18 minutes), then 2-minute review of key points.",
+  "cursor_response": "Day 1: Read pages 1-20 (about 18 minutes), then 2-minute review of key points.\r\nDay 2: Read pages 21-40 (about 18 minutes), then 2-minute review of key points.\r\nDay 3: Read pages 41-60 (about 18 minutes), then 2-minute review of key points.",
+  "rate_limit_notes": [],
+  "errors": [],
+  "at": "2026-12-17T12:52:23.369Z"
+}
