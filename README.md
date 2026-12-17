@@ -82,6 +82,7 @@ Those are validation targets for separate negative-path/adversarial campaigns an
 - [METHODOLOGY.md](METHODOLOGY.md) — evidence rules and derivation method
 - [CLAIMS_AND_EVIDENCE.md](CLAIMS_AND_EVIDENCE.md) — claim ledger: supported, bounded, and unsupported claims
 - [LIMITATIONS.md](LIMITATIONS.md) — explicit test and inference boundaries
+- [RW001–RW100 Evidence Explorer](results/EVIDENCE_EXPLORER.md) — human-readable scenario catalog with one-click links to authoritative raw evidence
 - [`results/`](results/) — machine-readable campaign metrics, summaries, and evidence-gap analysis
 - [`evidence/`](evidence/) — raw per-run evidence publication status and released source artifacts
 - `architecture/` — governance architecture and control-boundary documentation
