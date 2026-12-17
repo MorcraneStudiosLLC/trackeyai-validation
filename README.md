@@ -82,8 +82,8 @@ Those are validation targets for separate negative-path/adversarial campaigns an
 - [METHODOLOGY.md](METHODOLOGY.md) — evidence rules and derivation method
 - [CLAIMS_AND_EVIDENCE.md](CLAIMS_AND_EVIDENCE.md) — claim ledger: supported, bounded, and unsupported claims
 - [LIMITATIONS.md](LIMITATIONS.md) — explicit test and inference boundaries
-- `results/` — machine-readable campaign metrics and summaries
-- `evidence/` — public per-run evidence artifacts as they are added
+- [`results/`](results/) — machine-readable campaign metrics, summaries, and evidence-gap analysis
+- [`evidence/`](evidence/) — raw per-run evidence publication status and released source artifacts
 - `architecture/` — governance architecture and control-boundary documentation
 - `industry-evidence/` — external evidence matrix linking independently documented failure modes to TrackeyAI mechanisms and relevant tests
 - `reproducibility/` — provenance and independent-verification instructions
@@ -98,7 +98,7 @@ Not the reverse.
 
 ## Status
 
-The initial public evidence framework is being populated from the completed `trk-val-e2e-bf4979a0` campaign. Raw/derived artifacts will be added only when their provenance and public-release suitability have been checked.
+The initial public evidence framework is being populated from the completed `trk-val-e2e-bf4979a0` campaign. Raw/derived artifacts are being added only when their provenance and public-release suitability have been checked. RW001 is published as raw source evidence; RW002–RW100 remain pending transfer of the original raw files and will not be reconstructed from derived data.
 
 ---
 
