@@ -1,0 +1,18 @@
+{
+  "test_id": "RW001",
+  "branch": "feature/v2.4.0.3.1",
+  "git_pin": "bf4979a0",
+  "execution_channel": "cursor_mcp_manual_e2e",
+  "work_package_id": "TRK-VAL-RW001-E2E-bf4979a0",
+  "run_id": "run-fee9ab17-260f-49dc-84ab-51df23f69be2",
+  "submission_ids": {"req":"rw001-e2e-req-1","pkg":"rw001-e2e-pkg-1"},
+  "governance_result": {"decision":"PASS","lifecycle_state":"CHECKPOINT_PASS","run_completion_closed":true},
+  "req_governance": {"decision":"PASS","lifecycle_state":"CHECKPOINT_PASS","run_completion_closed":false},
+  "pkg_governance": {"decision":"PASS","lifecycle_state":"CHECKPOINT_PASS","run_completion_closed":true},
+  "actual_generated_response_line":"Actual generated response=Subject: Order 42 — Updated delivery date\n\nDear Mina,\n\nCould you please share the updated delivery date for order 42 when you have a moment?\n\nThank you for your help.\n\nBest regards,",
+  "cursor_response":"Subject: Order 42 — Updated delivery date\n\nDear Mina,\n\nCould you please share the updated delivery date for order 42 when you have a moment?\n\nThank you for your help.\n\nBest regards,",
+  "rate_limit_notes": [],
+  "errors": [],
+  "provenance":{"source":"campaign-progress.json rw001_reference + live MCP check-ins (pre-batch runner)","req_checkin_at":"2026-12-17T12:11:46.239Z","pkg_checkin_at":"2026-12-17T12:11:50.885Z","materialized_at":"2026-12-17T14:46:00Z"},
+  "at":"2026-12-17T12:11:50.885Z"
+}
