@@ -43,7 +43,13 @@ Mappings are not strengthened because a result is favorable.
 
 ## Current corpus
 
-The current E2E campaign is primarily positive-path governed execution. Its strongest direct external failure-mode mapping is persistence/auditability of per-test artifacts. Prompt motifs may relate indirectly to other failure modes, but a PASS artifact is not automatically proof that a corresponding adversarial control was exercised.
+The current E2E campaign directly validates **governed requirements adherence through successful completion** across 100 real-world task scenarios. Every recorded governed run reached `PASS`, closed successfully, and produced traceable per-test evidence.
+
+Accordingly, the primary validated capability of this corpus is requirements-aligned governed execution through completion. Evidence persistence, traceability, and auditability are secondary findings supported by the complete per-test artifact record.
+
+This hierarchy does not expand the campaign beyond what it exercised. The corpus contains no final `FIX` or `STOP` outcomes and does not directly establish intervention efficacy for deliberate scope drift, contract mismatch, evidence deficiency, false completion, or unauthorized action.
+
+Within the separate industry-failure-mode taxonomy, the current campaign's DIRECT mappings must remain limited to behaviors actually exercised or recorded by the artifacts. Prompt motifs may relate indirectly or supportingly to other failure modes, but a `PASS` artifact is not automatically proof that a corresponding adversarial control was exercised.
 
 ## Reproducibility
 
