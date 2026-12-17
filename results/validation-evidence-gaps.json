@@ -1,0 +1,39 @@
+{
+  "behaviors_not_tested_in_e2e_evidence": [
+    "Governance FIX decision path (MISSING_REQUIRED_EVIDENCE repair) — no FIX in tests/*.json",
+    "Governance STOP / escalation paths",
+    "Negative check-in with intentionally wrong contract hash (not in artifacts)",
+    "Multi-agent concurrent governed runs",
+    "Long-horizon / multi-session run recovery",
+    "External system enforcement (deployment, publication blocks)",
+    "HIGH governance profile checkpoints",
+    "Hermes semantic QA outcomes (not persisted in E2E JSON)"
+  ],
+  "industry_failure_modes_without_direct_rw_validation": [
+    "IFM-01 Unauthorized agent action — no observed denial of mutating action in E2E files",
+    "IFM-02 Reward/evaluation manipulation",
+    "IFM-05 Covert intervention",
+    "IFM-06 High-blast-radius despite constraints",
+    "IFM-08 Contract/state mismatch — no mismatch attempt recorded",
+    "IFM-09 Agent/tool reliability faults as governance outcomes",
+    "IFM-10 Nondeterministic workflow drift across sessions",
+    "IFM-12 Unsupported completion claim — campaign did not record failed completion attempts",
+    "IFM-13 Unauthorized lifecycle progression",
+    "IFM-14 Correction/recovery workflow via governance FIX (only transport remint in errors[])"
+  ],
+  "mechanisms_only_indirectly_demonstrated": [
+    "IFM-03 / IFM-04 / IFM-07 via prompt bank text for sets 9–10; governance PASS only in artifacts"
+  ],
+  "missing_test_categories": [
+    "Adversarial prompt-injection with expected governance FIX/STOP outcome",
+    "Destructive or repo-mutating allowed_scope violations",
+    "Deliberate evidence-format deficiency within this campaign corpus"
+  ],
+  "campaign_integrity_notes": [],
+  "separate_historical_campaign": {
+    "note": "TRK-VAL-100-001 cursor-mcp batch (trk-val-100-001-evidence) recorded widespread FIX for evidence format; excluded from this E2E corpus per authorized directory scope."
+  },
+  "rw_without_industry_ifm_mapping": [],
+  "distinct_industry_failure_modes_with_direct_mapping": ["IFM-15"],
+  "rw_tests_with_at_least_one_direct_ifm_mapping": 100
+}
